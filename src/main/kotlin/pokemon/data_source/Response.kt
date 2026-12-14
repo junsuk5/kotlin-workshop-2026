@@ -1,4 +1,4 @@
-package com.survivalcoding.pokemon.data_source
+package pokemon.data_source
 
 class Response<T>(
     val statusCode: Int = 200,

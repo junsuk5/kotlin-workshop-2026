@@ -1,4 +1,4 @@
-package com.survivalcoding.pokemon.model
+package pokemon.model
 
 data class Pokemon(
     val name: String,

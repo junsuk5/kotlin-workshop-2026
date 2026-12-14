@@ -1,6 +1,6 @@
-package com.survivalcoding.pokemon.repository
+package pokemon.repository
 
-import com.survivalcoding.pokemon.model.Pokemon
+import pokemon.model.Pokemon
 
 interface PokemonRepository {
     suspend fun getPokemons(): List<Pokemon>

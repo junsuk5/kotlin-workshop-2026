@@ -1,6 +1,6 @@
-package com.survivalcoding.pokemon.repository
+package pokemon.repository
 
-import com.survivalcoding.pokemon.model.Pokemon
+import pokemon.model.Pokemon
 
 class PokemonRepositoryImpl: PokemonRepository {
     override suspend fun getPokemons(): List<Pokemon> {
