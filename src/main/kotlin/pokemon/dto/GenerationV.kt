@@ -1,0 +1,13 @@
+package pokemon.dto
+
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class GenerationV(
+    @SerialName("black-white")
+    val blackWhite: BlackWhite?,
+    @SerialName("icons")
+    val icons: IconsXXXXX?
+)
