@@ -1,24 +1,33 @@
 package com.survivalcoding
 
-open class Weathers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.runBlocking
+import kotlin.system.measureNanoTime
 
-class MyWeathers: Weathers() {
-    fun tomorrow() {
+object Weathers
 
-    }
+// 확장함수
+suspend fun Weathers.tomorrow() {
+    println("tomorrow start")
+    delay(2000)
+    println("tomorrow end")
 }
 
-fun main() {
-    val weathers1 = MyWeathers()
-    val weathers2 = Weathers()
-    weathers1.tomorrow()
+//class MyWeathers: Weathers() {
+//    fun tomorrow() {
+//
+//    }
+//}
 
-    println(weathers1 === weathers2)
+fun main() = runBlocking {
+    val weathers1 = Weathers
+    weathers1.tomorrow()
 
     println(Thread.currentThread())
 
     // 오래걸리늘 걸
-    Thread.sleep(2000)
+//    Thread.sleep(2000)
 
     println("Hello World!")
 }

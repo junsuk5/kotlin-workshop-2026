@@ -1,0 +1,14 @@
+### GET 방식
+GET https://jsonplaceholder.typicode.com/posts
+
+### POST 방식
+POST https://jsonplaceholder.typicode.com/posts
+Content-Type: application/json
+
+{
+  "userId": 5,
+  "title": "헬로",
+  "body": "월드"
+}
+
+###
