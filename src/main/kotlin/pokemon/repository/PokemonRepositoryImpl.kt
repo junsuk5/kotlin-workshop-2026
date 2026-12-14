@@ -13,12 +13,16 @@ class PokemonRepositoryImpl(
     }
 
     override suspend fun getPokemon(name: String): Pokemon? {
-        val response = dataSource.getPokemon(name)
+        try {
+            val response = dataSource.getPokemon(name)
 
-        return if (response.statusCode == 200) {
-            response.body.toModel()
-        } else {
-            null
+            return if (response.statusCode == 200) {
+                response.body.toModel()
+            } else {
+                null
+            }
+        } catch (e: Exception) {
+            return null
         }
     }
 }
