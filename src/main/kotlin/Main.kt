@@ -6,6 +6,17 @@ data class Person(
 )
 
 fun main() {
+    val items: List<Int> = listOf(1, 2, 3, 4, 5)
+
+    for (item in items) {
+        if (item % 2 == 0)
+            println(item)
+    }
+
+    items.filter {
+        it % 2 == 0
+    }
+
     val person = Person(
         name = "Dmitry",
         age = 25,
@@ -30,4 +41,16 @@ fun main() {
 
 
     println("Hello world!")
+}
+
+enum class AuthState {
+    AUTHENTICATED, UNAUTHENTICATED, UNKNOWN
+}
+
+fun something(authState: AuthState) {
+    when (authState) {
+        AuthState.AUTHENTICATED -> TODO()
+        AuthState.UNAUTHENTICATED -> TODO()
+        AuthState.UNKNOWN -> TODO()
+    }
 }
